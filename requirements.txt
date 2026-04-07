@@ -1,0 +1,7 @@
+# Requirements for Sales Analytics Dashboard
+pandas>=1.5.0
+matplotlib>=3.6.0
+sqlalchemy>=2.0.0
+
+# For PostgreSQL (uncomment if using PostgreSQL instead of SQLite)
+# psycopg2-binary>=2.9.0
